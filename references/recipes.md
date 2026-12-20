@@ -40,7 +40,7 @@ Rises 18 px in 0.50 (enter), opacity in 0.12, no bounce. Exits by opacity (0.30,
 ## Swaps and continuity
 - **Hero transforms:** change Size, Roundness or content of the same object, or cover it mid-movement with the next one in the same place (replacer). Example: a marker that walks, lights numbers by a parented matte and becomes the panel (Size 100×100 radius 150 → 560×300 radius 44 in 32 f, starting 12 f before the position move ends).
 - **Groups that swap = one continuous movement:** the leaving group accelerates (exit), the swap happens at peak speed, the arriving group lands (enter), motion blur on. No stop in the middle.
-- **Fixed characters** (e.g. "You" and "Broker") stay in one place for the whole panel; connection lines start at each origin and arrive together.
+- **Fixed characters** (e.g. "Customer" and "Company") stay in one place for the whole panel; connection lines start at each origin and arrive together.
 - **Items struck out on purpose:** all at ~25–30 % opacity, the sentence that explains them at 100 %.
 - **Clean swaps of small pieces:** pieces under ~420 × 140 px that move more than ~60 px between screens should travel (slide) with their group instead of vanishing and reappearing.
 
