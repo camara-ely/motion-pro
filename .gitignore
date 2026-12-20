@@ -1,4 +1,4 @@
 .DS_Store
-qa/
+/qa/
 *.pyc
 __pycache__/
