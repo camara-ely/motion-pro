@@ -61,7 +61,7 @@ All recipes (glass, card, chip, text, titles, swaps, lines, charts, counters, ba
 
 ## Composition: where motion fails most
 The motion is usually right; the *screen* is weak. Before animating, the screen must pass:
-- **Hero = the noun of the sentence as a concrete object** (coin for cost, calendar for expiry, basket for a fund), 25–40 % of the area, spotted within 1 s in a blurred thumbnail.
+- **Hero = the noun of the sentence as a concrete object** (coin for price, calendar for deadline, basket for a bundle), 25–40 % of the area, spotted within 1 s in a blurred thumbnail.
 - **3–7 elements in zones**; every empty area > 20 % has a job (title breathing room, landing spot).
 - **One hero persists while its content changes ~every 3 s.** Cutting to a new card per sentence is the #1 mistake.
 - **Three screens in a row never share a composition** (side, scale, zones, light/dark).

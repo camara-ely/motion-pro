@@ -35,7 +35,7 @@ Rises 18 px in 0.50 (enter), opacity in 0.12, no bounce. Exits by opacity (0.30,
 - **Needle / gauge pointer:** anchor at the base pivot, animate rotation only, fixed length.
 - **Bar:** grows and shrinks along its axis; when its end changes from round to square, animate the radius with the movement.
 - **Steps (dots, contracts, days):** light one at a time, in the direction of their meaning.
-- **Charts are narrative:** Buy/Profit/Loss labels sit on the point they describe; a generic decorative chart fails.
+- **Charts are narrative:** labels ("start", "peak", "drop") sit on the point they describe; a generic decorative chart fails.
 
 ## Swaps and continuity
 - **Hero transforms:** change Size, Roundness or content of the same object, or cover it mid-movement with the next one in the same place (replacer). Example: a marker that walks, lights numbers by a parented matte and becomes the panel (Size 100×100 radius 150 → 560×300 radius 44 in 32 f, starting 12 f before the position move ends).
